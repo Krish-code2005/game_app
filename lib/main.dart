@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:quest_game/Quest/memory_game.dart';
+import 'package:quest_game/Quest/splash.dart';
 import 'package:quest_game/home_screen.dart';
 import 'package:quest_game/music.dart';
 import 'package:quest_game/reward.dart';
@@ -20,7 +21,7 @@ class MyApp extends StatelessWidget {
 
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const HomeScreen(
+      home: const Splash(
         
       ),
     );
